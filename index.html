@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Patrick Brent Santiago — AI-First Product Builder</title>
-<meta name="description" content="I build real products by directing AI coding tools: UniDorms.ph, a student-housing marketplace, and Deskboard. Philippines (UTC+8), open to remote work.">
+<meta name="description" content="AI Automation Builder: I turn workflows into working AI systems using Claude Code and AI agents.">
 <link rel="canonical" href="https://brentbuilds.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Patrick Brent Santiago">
 <meta property="og:title" content="Patrick Brent Santiago — AI-First Product Builder">
-<meta property="og:description" content="I build real products by directing AI coding tools: UniDorms.ph and Deskboard. Philippines (UTC+8), open to remote roles.">
+<meta property="og:description" content="AI Automation Builder: I turn workflows into working AI systems using Claude Code and AI agents.">
 <meta property="og:url" content="https://brentbuilds.pages.dev/">
 <meta property="og:image" content="https://brentbuilds.pages.dev/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Patrick Brent Santiago — AI-First Product Builder">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Patrick Brent Santiago — AI-First Product Builder">
-<meta name="twitter:description" content="I build real products by directing AI coding tools: UniDorms.ph and Deskboard.">
+<meta name="twitter:description" content="AI Automation Builder: I turn workflows into working AI systems using Claude Code and AI agents.">
 <meta name="twitter:image" content="https://brentbuilds.pages.dev/og-image.png">
 <meta name="twitter:image:alt" content="Patrick Brent Santiago — AI-First Product Builder">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -106,6 +106,7 @@ a{color:var(--teal-deep);text-underline-offset:3px}
 .status.teal{background:var(--teal-soft);color:var(--teal-deep)}
 .proj ul{margin:14px 0 18px;padding-left:20px;color:var(--ink-soft)}
 .proj li{margin-bottom:6px}
+.shots{display:grid;gap:10px;margin:4px 0 18px}.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
 .chip{font-size:.78rem;font-weight:600;color:var(--navy-2);background:#eef1f3;border-radius:6px;padding:4px 9px}
 /* how */
@@ -224,7 +225,7 @@ button.btn{font-family:inherit;cursor:pointer}
   <div>
     <p class="eyebrow">AI-First Product Builder</p>
     <h1>I build working AI systems and automations by <span class="hl">directing AI</span>.</h1>
-    <p class="lede">I'm Patrick, based in Quezon City. I decide what to build, direct Claude Code to build it, then review and test the result until it works. I'm open to full-time and contract roles on teams building AI systems.</p>
+    <p class="lede">I'm Patrick, based in Quezon City. I decide what to build, direct Claude Code to build it, then test the result and get anything that fails fixed until it works. I'm open to full-time and contract roles on teams building AI systems.</p>
     <div class="btns">
       <a class="btn primary" href="mailto:brentbuilds.dev@gmail.com?subject=Hiring%20inquiry">Email me</a>
       <a class="btn" href="#work">See my work</a>
@@ -248,7 +249,13 @@ button.btn{font-family:inherit;cursor:pointer}
         <li>What was built: listings and search, landlord ID checks, host reputation, an admin dashboard, and email notifications, with rate limits and automated tests around logins and listings. Built on Next.js, React, Tailwind, Supabase and Vercel.</li>
       </ul>
       <div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">Tailwind</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Vercel</span></div>
+      <div class="shots">
+        <img src="img/shots/unidorms-home.webp" alt="UniDorms home page with search and a featured verified listing" width="1200" height="750" loading="lazy" decoding="async">
+        <img src="img/shots/unidorms-browse.webp" alt="UniDorms browse page listing verified student dorms" width="1200" height="750" loading="lazy" decoding="async">
+        <img src="img/shots/unidorms-listing.webp" alt="UniDorms listing page for a studio near UST" width="1200" height="750" loading="lazy" decoding="async">
+      </div>
       <a class="btn sm" href="https://unidorms.ph" target="_blank" rel="noopener noreferrer">Visit unidorms.ph ↗</a>
+      <p class="mail">Parked while it waits on business registration.</p>
     </article>
     <article class="proj">
       <div class="proj-head"><div class="proj-title"><img class="logo" src="img/deskboard.png" alt="" width="44" height="44"><h3>Deskboard</h3></div><span class="status teal">In progress</span></div>
@@ -257,6 +264,10 @@ button.btn{font-family:inherit;cursor:pointer}
         <li>What was built: an infinite board for notes, checklists and links, a planner, two-way Google Calendar sync, and a phone view over local Wi-Fi. Your data stays on your machine. Built with Tauri, React and Tailwind by directing Claude Code.</li>
       </ul>
       <div class="chips"><span class="chip">Tauri</span><span class="chip">React</span><span class="chip">Tailwind</span><span class="chip">Claude</span></div>
+      <div class="shots">
+        <img src="img/shots/deskboard-board.webp" alt="Deskboard board with notes, a checklist, an image and the calendar panel" width="1200" height="750" loading="lazy" decoding="async">
+        <img src="img/shots/deskboard-student-board.webp" alt="Deskboard Student board with class, assignment and study widgets" width="1200" height="750" loading="lazy" decoding="async">
+      </div>
     </article>
   </div>
 </div></section>
@@ -267,8 +278,8 @@ button.btn{font-family:inherit;cursor:pointer}
   <p class="lede">I work with Claude, Gemini and Grok. My job is deciding what to build and making sure it works.</p>
   <div class="steps">
     <div class="step"><b>Scope</b><span>Who it's for, what problem it solves, what ships first.</span></div>
-    <div class="step"><b>Specify</b><span>Exact behavior and edge cases, like two people paying for one room.</span></div>
-    <div class="step"><b>Test</b><span>Rate limits and automated tests on logins, payments and listings, plus my own hands-on checks.</span></div>
+    <div class="step"><b>Specify</b><span>Exact behavior and edge cases, like two students booking the same room.</span></div>
+    <div class="step"><b>Test</b><span>Rate limits and automated tests on logins and listings, plus my own hands-on checks.</span></div>
     <div class="step"><b>Ship</b><span>Deploy, check it against the plan, fix and repeat.</span></div>
   </div>
 </div></section>
@@ -299,7 +310,7 @@ button.btn{font-family:inherit;cursor:pointer}
   <!-- Add GitHub link once a public repo exists -->
   <p class="eyebrow">Contact</p>
   <h2>Have something to build?</h2>
-  <p class="lede">I'm open to remote roles and freelance builds. Email me and I'll reply within a day.</p>
+  <p class="lede">I'm open to full-time and contract roles on teams building AI systems. Email me and I'll reply within a day.</p>
   <div class="btns">
     <a class="btn primary" href="mailto:brentbuilds.dev@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/patrick-brent-santiago" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
@@ -316,31 +327,32 @@ button.btn{font-family:inherit;cursor:pointer}
     <div class="resume-head">
       <div>
         <h2 id="resume-title">Patrick Brent Santiago</h2>
-        <p class="resume-role">AI-First Product Builder · Full-Stack Developer</p>
-        <p class="resume-meta">Quezon City, Philippines (UTC+8) · Open to remote junior roles · <span class="nw">+63 917 111 0224</span><br>brentbuilds.dev@gmail.com · linkedin.com/in/patrick-brent-santiago</p>
+        <p class="resume-role">AI Automation Builder · AI Systems and Integrations</p>
+        <p class="resume-meta">Quezon City, Philippines (UTC+8) · Open to remote junior roles, full-time or contract · <span class="nw">+63 917 111 0224</span><br>brentbuilds.dev@gmail.com · linkedin.com/in/patrick-brent-santiago</p>
       </div>
       <button class="btn sm resume-close" type="button" data-resume-close aria-label="Close résumé">Close ✕</button>
     </div>
     <h3>Summary</h3>
-    <p>AI-first product builder and full-stack developer in Quezon City, Philippines (UTC+8), open to remote junior roles with US, EU, or APAC overlap. Building UniDorms (unidorms.ph) solo with AI-assisted development on Next.js, React, Node.js, Supabase Postgres, and Vercel. Owns a feature from schema to deploy, writes clear async updates, and reviews payment and data changes before release.</p>
+    <p>AI automation builder in Quezon City, Philippines (UTC+8), open to remote junior AI automation and AI integration roles, full-time or contract, with US, EU, or APAC overlap. I build working AI systems by directing Claude Code and AI agents: I set the scope and specs, then test each build and get fixes made until it works. My main project is UniDorms, a student-housing web app I built solo in about four months (now parked while it waits on business registration). I also built Deskboard, a local-first desktop app, and a multi-agent workflow that handles inbox sorting, research, drafting and fact checks, with my approval required before anything goes out. I own features end to end, write clear async updates, and test changes before release.</p>
     <h3>Experience</h3>
-    <h4>Independent Builder, AI-built products — UniDorms (unidorms.ph)</h4>
-    <p class="resume-when">Sachi Tech OPC · 2026 — Present</p>
+    <h4>Independent Builder, AI-built products — Sachi Tech OPC</h4>
+    <p class="resume-when">2026 — Present</p>
     <ul>
-      <li>Building a two-sided student-housing marketplace solo: listings, landlord KYC, host reputation, an admin dashboard, and transactional email.</li>
-      <li>Built the app in four months with AI-assisted development on Next.js, React, Tailwind, Node.js, and Supabase Postgres, with continuous deploys on Vercel.</li>
-      <li>Added rate limits and automated tests around auth, payments, and listing writes.</li>
+      <li><b>UniDorms (unidorms.ph)</b>, my own project, parked while it waits on business registration. Built solo in about four months by directing AI: a two-sided student-housing web app with listings and search, landlord ID checks, host reputation, an admin dashboard, and email notifications, plus rate limits and automated tests around logins and listings. I test logins, listings and admin flows before release. Stack: Next.js, React, Tailwind, Supabase (Postgres), Vercel.</li>
+      <li><b>Deskboard</b>, a local-first desktop app for Windows and macOS that started as a tool for myself. It has an infinite board for notes, checklists and links, a planner, two-way Google Calendar sync, and a phone view over local Wi-Fi. Data stays on the machine. Built with Tauri, React and Tailwind by directing Claude Code. In progress.</li>
+      <li><b>Multi-agent workflow automation</b>, built to run my own job search. Several AI agents each do one job: watch the inbox and sort replies, research leads, draft messages, and polish wording. Before anything goes out, it checks that the email address can receive mail, that there are no duplicates, and that the facts match. I set the rules and approve every send.</li>
+      <li>I own the scope, specs, edge cases and testing, and AI coding agents like Claude Code build it.</li>
     </ul>
     <h4>Health Insurance Advisor — Sun Life of Canada</h4>
     <p class="resume-when">Part-time, commission-only · MDRT Qualifier, 2026 · February 2025 — Present · Philippines</p>
     <ul>
-      <li>MDRT Qualifier, 2026. Advise families on health and protection plans in spare time, from needs analysis through application and after-sales service.</li>
-      <li>Run my own pipeline and records, with no fixed hours, so engineering stays the primary work.</li>
+      <li>Advise families on health and protection plans in my spare time, from needs analysis through application and after-sales service.</li>
+      <li>Run my own pipeline and records, with no fixed hours, so building stays my main work.</li>
     </ul>
     <h4>Sales Manager — Digital Network Communications</h4>
     <p class="resume-when">2024 — September 2025</p>
     <ul>
-      <li>Owned telecom projects and client accounts from scoping through delivery, and coordinated technical teams to hit schedule.</li>
+      <li>Owned telecom projects and client accounts from scoping through delivery, and coordinated technical teams to stay on schedule.</li>
       <li>Inspected sites for feasibility and won accounts through direct outreach.</li>
     </ul>
     <h4>Accounting Intern — PGA Cars</h4>
@@ -352,9 +364,10 @@ button.btn{font-family:inherit;cursor:pointer}
     </ul>
     <h3>Skills</h3>
     <ul>
-      <li><b>Frontend:</b> React, Next.js, React Native, Tailwind, JavaScript.</li>
-      <li><b>Backend and infra:</b> Node.js, REST APIs, Supabase, PostgreSQL (Postgres), Vercel, Git.</li>
-      <li><b>Payments and AI:</b> Xendit, Resend, Claude, Gemini; AI-assisted development workflow.</li>
+      <li><b>AI and automation:</b> AI automation, workflow automation, AI agents and multi-agent workflows, LLM tools (Claude Code, Claude, Gemini, Grok), directing AI to build working systems, specs and testing.</li>
+      <li><b>Web and infra:</b> Next.js, React, Tailwind, JavaScript, Supabase, PostgreSQL (Postgres), Vercel, Git.</li>
+      <li><b>Integrations:</b> API integration, REST APIs, Google Calendar API, Resend (transactional email).</li>
+      <li><b>Desktop:</b> Tauri.</li>
       <li><b>Data:</b> SQL, Excel, Minitab.</li>
     </ul>
     <h3>Recognition</h3>
@@ -363,6 +376,7 @@ button.btn{font-family:inherit;cursor:pointer}
     <p>De La Salle University — Manila. B.S. Industrial Engineering, Minor in IT. 2019 — 2024.</p>
     <div class="resume-foot">
       <a class="btn sm primary" href="resume.pdf" download>Download PDF</a>
+      <a class="btn sm" href="assets/Patrick_Santiago_CV_ATS.pdf" download>Download CV (ATS)</a>
       <span>PDF is the same résumé, for saving or printing.</span>
     </div>
   </div>
